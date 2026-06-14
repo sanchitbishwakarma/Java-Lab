@@ -17,7 +17,7 @@ public class MethodDemo {
         int number = scanner.nextInt();
         double squareRoot = Math.sqrt(number);
         long factorialResult = factorial(number);
-
+//HEHEHAJA
         System.out.println("\n--- Results ---");
         System.out.println("Number: " + number);
         System.out.println("Square Root (using Math.sqrt()): " + squareRoot);
